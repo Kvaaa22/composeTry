@@ -21,11 +21,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             ComposeTryTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android11",
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                Scaffold(modifier = Modifier.fillMaxSize()) {
+
                 }
             }
         }
@@ -39,4 +36,12 @@ fun DemoText(message: String, fontSize: Float) {
         fontSize = fontSize.sp,
         fontWeight = FontWeight.Bold
     )
+}
+
+@Preview
+@Composable
+fun DemoTextPreview() {
+    ComposeTryTheme {
+        DemoText(message = "Welcome to Android", fontSize = 12f)
+    }
 }
