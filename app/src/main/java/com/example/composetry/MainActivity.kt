@@ -43,7 +43,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 fun GreetingPreview() {
     ComposeTryTheme {
         Scaffold(modifier=Modifier.fillMaxSize()){innerPadding ->
-            Greeting("Compose", modifier = Modifier.padding(innerPadding))
+            Greeting("Compose1", modifier = Modifier.padding(innerPadding))
         }
 
     }
