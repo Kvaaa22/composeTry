@@ -32,4 +32,9 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun DemoText(message: String, fontSize: Float) {
+    Text(
+        text = message,
+        fontSize = fontSize.sp,
+        fontWeight = FontWeight.Bold
+    )
 }
